@@ -17,14 +17,7 @@ Four shapes, each in two versions: `on-light` (dark logo, for light backgrounds)
 
 ## Colors
 
-| Role | Hex |
-|------|-----|
-| Product accent | `#10B981` |
-| Background | `#08090D` |
-| Primary text | `#EEEDF2` |
-| Deep navy | `#0F2350` |
-
-Full system: [`colors.md`](./colors.md).
+The light palette and the logo colors: [`colors.md`](./colors.md).
 
 ## Favicons and avatar
 

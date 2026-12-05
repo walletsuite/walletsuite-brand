@@ -18,14 +18,14 @@
 |------|-----|-----|-----|
 | Product accent | `#10B981` | 16 185 129 | CTAs, links, focus, success |
 | Accent light | `#6EE7B7` | 110 231 183 | Hover, subtle highlights |
-| Brand mark | `#21A1DC` | 33 161 220 | Logo only. Not a UI accent. |
 
-`#10B981` is the product accent. `#21A1DC` is reserved for the logo.
+`#10B981` is the product accent.
 
-## Logo on backgrounds
+## Logo
 
-| Background | Variant | Fill |
-|------------|---------|------|
-| Dark (`#08090D`) | `walletsuite-logo.svg` | full color |
-| Light | `walletsuite-logo-mono-dark.svg` | `#1C6CAC → #1A7BC0` gradient |
-| Dark, single-channel | `walletsuite-logo-mono-light.svg` | `#FFFFFF` |
+| Background | Files | Fill | RGB |
+|------------|-------|------|-----|
+| Light | `logo/*-on-light` | `#151918` | 21 25 24 |
+| Dark | `logo/*-on-dark` | `#FFFFFF` | 255 255 255 |
+
+Favicons and the social avatar: white symbol on a `#13251E` tile (19 37 30).

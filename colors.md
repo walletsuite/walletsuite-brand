@@ -1,31 +1,25 @@
 # WalletSuite Brand Colors
 
-## Surfaces
+Light palette, as used on walletsuite.io.
 
-| Role | Hex | RGB |
-|------|-----|-----|
-| Background | `#08090D` | 8 9 13 |
-| Surface 1 | `#0D0E14` | 13 14 20 |
-| Surface 2 | `#12141B` | 18 20 27 |
-| Surface 3 | `#191B24` | 25 27 36 |
-| Primary text | `#EEEDF2` | 238 237 242 |
-| Secondary text | `rgba(238,237,242,0.70)` | — |
-| Tertiary text | `rgba(238,237,242,0.48)` | — |
-
-## Accents
+## Palette
 
 | Role | Hex | RGB | Use |
 |------|-----|-----|-----|
-| Product accent | `#10B981` | 16 185 129 | CTAs, links, focus, success |
-| Accent light | `#6EE7B7` | 110 231 183 | Hover, subtle highlights |
-| Brand mark | `#21A1DC` | 33 161 220 | Logo only. Not a UI accent. |
+| Background | `#F5F7F7` | 245 247 247 | Page background |
+| Surface | `#FFFFFF` | 255 255 255 | Cards, menus |
+| Heading | `#151918` | 21 25 24 | Headings, titles, dark panels |
+| Text | `#193644` | 25 54 68 | Body text |
+| Secondary text | `#6D818D` | 109 129 141 | Captions, supporting copy |
+| Label | `#2F6882` | 47 104 130 | Eyebrows and labels above headings |
+| Link | `#32657E` | 50 101 126 | Links |
+| Border | `#DFE8EC` | 223 232 236 | Dividers, card and menu borders |
 
-`#10B981` is the product accent. `#21A1DC` is reserved for the logo.
+## Logo
 
-## Logo on backgrounds
+| Background | Files | Fill | RGB |
+|------------|-------|------|-----|
+| Light | `logo/*-on-light` | `#151918` | 21 25 24 |
+| Dark | `logo/*-on-dark` | `#FFFFFF` | 255 255 255 |
 
-| Background | Variant | Fill |
-|------------|---------|------|
-| Dark (`#08090D`) | `walletsuite-logo.svg` | full color |
-| Light | `walletsuite-logo-mono-dark.svg` | `#1C6CAC → #1A7BC0` gradient |
-| Dark, single-channel | `walletsuite-logo-mono-light.svg` | `#FFFFFF` |
+Favicons and the social avatar: white symbol on a `#13251E` tile (19 37 30).
